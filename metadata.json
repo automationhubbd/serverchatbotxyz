@@ -1,0 +1,5 @@
+{
+  "name": "WPPConnect Dashboard",
+  "description": "A comprehensive dashboard to manage WPPConnect Server sessions, view QR codes, configure webhooks, and test messaging capabilities.",
+  "requestFramePermissions": []
+}
